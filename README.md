@@ -6,7 +6,7 @@
 
 ## 📥 Download & Security
 
-* 👉 **[Download Smart Screen Recorder Pro v1.0.0 (Windows 64-bit - 68.4 MB)](https://github.com)**
+* 👉 **[Download Smart Screen Recorder Pro v1.0.0 (Windows 64-bit - 68.4 MB)](../../releases/download/v1.0.0/SmartScreenRecorderPro-Setup-x64.exe)**
 * 🛡️ **VirusTotal Scan:** [100% Clean (0/55 Security Vendors Flagged)](https://virustotal.com)
 * **License:** 100% Freeware Edition (No Watermarks, No Subscription, No Recording Limits)
 
@@ -32,6 +32,6 @@
 ## 👨‍💻 Developer & Support
 
 Developed by **Razmohammad**
-* **GitHub:** [@raz42275](https://github.com)
+* **GitHub:** [@raz42275](../../..)
 * **Email:** razm25183@gmail.com
 * **WhatsApp:** +93766906528
